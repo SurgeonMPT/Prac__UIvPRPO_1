@@ -14,3 +14,7 @@ def divide(a, b):
     if b == 0:
         raise ValueError("Cannot divide by zero")
     return a / b
+
+
+def discriminant(a, b, c):
+    return b ** 2 - 4 * a * c
